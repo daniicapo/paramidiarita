@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>PARA TIIII MI NIÑA 💖</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(180deg, #ffeef2, #fff);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: #444;
+    overflow-x: hidden;
+}
+
+/* ❤️ CORAZONES GLOBAL */
+.hearts-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.heart {
+    position: absolute;
+    bottom: -60px;
+    color: rgba(217,79,112,0.25);
+    animation: subir linear forwards;
+    user-select: none;
+}
+
+/* Animación corazones */
+@keyframes subir {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    15% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-120vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* ================= CARTA ================= */
+
+.card {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: rgba(255, 255, 255, 0.88); /* deja ver corazones */
+    border-radius: 25px;
+    padding: 40px;
+    padding-right: 80px;
+    position: relative;
+    z-index: 10;
+    box-shadow:
+        0 10px 30px rgba(217,79,112,0.15),
+        0 25px 60px rgba(0,0,0,0.12);
+    animation: aparecer 1.4s ease-out;
+}
+
+/* Aparición carta */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Layout */
+.layout-carta {
+    display: flex;
+    justify-content: center;
+}
+
+/* Texto */
+.contenido-carta {
+    max-width: 650px;
+    text-align: center;
+}
+
+.text {
+    line-height: 1.9;
+    font-size: 18px;
+    white-space: pre-line;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    color: #d94f70;
+    margin-bottom: 25px;
+}
+
+/* Gatitos */
+.gato {
+    height: auto;
+}
+
+.gato.arriba {
+    display: block;
+    margin: 0 auto 25px auto;
+}
+
+/* Gatito gris */
+.gatito-externo {
+    position: absolute;
+    right: -20px;
+    top: 55%;
+    width: 320px;
+    pointer-events: none;
+    animation: respirar 4s ease-in-out infinite;
+    filter: drop-shadow(0 14px 20px rgba(0,0,0,0.28));
+}
+
+@keyframes respirar {
+    0% {
+        transform: translateY(-50%) scale(1);
+    }
+    50% {
+        transform: translateY(-50%) scale(1.04);
+    }
+    100% {
+        transform: translateY(-50%) scale(1);
+    }
+}
+
+/* Firma */
+.firma {
+    margin-top: 30px;
+    font-weight: bold;
+    text-align: center;
+    color: #d94f70;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .gatito-externo {
+        position: static;
+        transform: none;
+        animation: none;
+        width: 220px;
+        margin: 20px auto 0 auto;
+    }
+
+.imagen-firma {
+    display: block;
+    margin: 20px auto 0 auto; /* centrada debajo de la firma */
+    width: 160px;         /* tamaño controlado */
+    height: auto;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- ❤️ CORAZONES RANDOM INFINITOS -->
+<div class="hearts-container" id="hearts"></div>
+
+<div class="card">
+
+    <img src="gatito arriba del texto.png" class="gato arriba">
+
+    <h1>🎄💖 Feliz navidad mi Diarita 💖🎄</h1>
+
+    <div class="layout-carta">
+        <div class="contenido-carta">
+            <div class="text">
+No se como empezar esto, porque es la primera vez que escribo una carta así y la verdad me pone feliz de hacer una carta para la persona que amo mucho pero espero que te guste porque lo he hecho con todo el amor y cariño del mundo.
+Mientras estaba pensando en que escribirte me di cuenta que después de Navidad cumplimos dos meses conociéndonos. Y se que puede ser poco tiempo, para mí significa muchísimo, porque en tan poco tiempo lograste convertirte en alguien muy importante en mi vida, y yo nunca pensé que iba a conocer a alguien como vos, porque sinceramente no es fácil encontrar a una persona así, con esa forma de ser, con esa dulzura, con esa manera tan linda de tratarme. Así que sí, me siento muy y muy afortunado de haberte conocido, pero enga vamos con lo directo.
+
+Hago esta carta para expresarme como me siento y decirte lo feliz que estoy, aunque nuestra forma de conocernos fue un poco rara tio, porque primero hablamos por algo que estaba pasando jashds, después dejamos de hablar porque ya se había terminado el tema de todo ese asunto, y yo pensé que ya no hablaríamos mas pero después me sorprendiste mandándome solicitud, y de verdad no pensé que llegaríamos a tener esta linda relación que tenemos ahora, me siento muy feliz de todo esto, mee gusta muchísimo pasar tiempo contigo, me gustan las llamadas que siempre hacemos, me gusta cuando nos quedamos tarde hablando, me gusta incluso cuando nos vamos a dormir en llamada, porque me hace sentir bien y tranquilo. Me gusta escuchar tu voz, tu risa ijijijij que cuando lo escucho me hace reír también y no me cansaría de escucharla que incluso lo pondría de notificación jahdsa
+también disfruto mucho cuando jugamos juntos, y cuando compartimos cosas simples, valoro muchísimo el tiempo que me dedicás, tu atención, tu cariño, y quiero que sepas que todo lo que me das lo valoro con el corazón.
+De verdad no me arrepiento para nada de haberte hablado, de haberte conocido, me gusta todo lo que tenemos, todo lo que es ahora, todo lo que estamos construyendo de a poco, y si puedo pedir algo, sería simplemente a ti, seguir estando a tu lado, seguir compartiendo estos lindos momentos juntos, porque se que con esto no lo tendre con otra persona, eres alguien única para mi y muy especial.
+Con lo poco que te conozco ya te convertiste en alguien que quiero muchísimo y que ocupa un lugar enorme en mi vida y en mi corazón. Te doy mi palabra que siempre voy a estar para ti, en las buenas y en las malas, para escucharte cuando lo necesites, para apoyarte cuando estés mal, y sobre todo estar ahí para hacerte feliz, Nunca dudes en decirme cómo te sentís conmigo, porque me importa, porque me interesa, porque quiero cuidarte.
+Y bueno el tema principal es.....
+
+ FELIZ NAVIDAD MI DIARITAAAAAAA ✨🎄
+
+Como te prometí, acá estoy contigo en Navidad, como estuve en tu cumpleaños y asi también lo estaré en año nuevo contigo, estoy feliz de compartir estos momentos contigo y ojo que cada año lo vamos a compartir juntos eh chaval, porque todo es más lindo cuando estás a mi lado mi linda diarita pero gracias de verdad por estar conmigo, por dejarme entrar en tu vida, por darme un lugarcito en tu corazóncito tan hermoso y cálido, no se como podría agradecértelo pero de verdad gracias por todo mi diarita.
+Perdón si las carta fue poco, pero lo hice con todo mi amor y cariño, es la primera vez que hago una carta asi y espero que te guste.
+no olvides nunca lo mucho que te amo y lo muchísimo que te quiero.
+Feliz Navidad mi diarita 💖
+            </div>
+
+            <div class="firma">
+                Atte., tu danielito 💖
+            </div> 
+
+<img src="gatito-navidad.png" class="imagen-firma">
+
+        </div>
+    </div>
+
+    <img src="gatito de patas.png" class="gatito-externo">
+
+</div>
+
+<script>
+const container = document.getElementById("hearts");
+
+function crearCorazon() {
+    const heart = document.createElement("span");
+    heart.className = "heart";
+    heart.textContent = "❤";
+
+    // posición horizontal random
+    heart.style.left = Math.random() * 100 + "vw";
+
+    // tamaño más grande (pero controlado)
+    const size = Math.random() * 35 + 30; // 30px - 65px
+    heart.style.fontSize = size + "px";
+
+    // duración random
+    const duration = Math.random() * 6 + 8; // 8s - 14s
+    heart.style.animationDuration = duration + "s";
+
+    container.appendChild(heart);
+
+    // eliminar cuando termina
+    setTimeout(() => {
+        heart.remove();
+    }, duration * 1000);
+}
+
+// muchos más corazones
+setInterval(crearCorazon, 250);
+</script>
+
+</body>
+</html>
